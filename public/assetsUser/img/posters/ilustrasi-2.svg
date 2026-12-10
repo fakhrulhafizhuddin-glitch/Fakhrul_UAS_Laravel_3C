@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#FAF5EE"/>
+  <rect x="36" y="36" width="528" height="728" rx="20" fill="none" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="300" cy="310" r="165" fill="#D1FAE5"/>
+  <path d="M220 420 C220 270 380 270 380 420 Z" fill="#065F46"/>
+  <rect x="200" y="420" width="200" height="22" rx="11" fill="#0F172A"/>
+  <path d="M265 255 Q245 200 285 165 Q295 215 265 255 Z" fill="#00B87C"/>
+  <path d="M335 260 Q365 205 320 155 Q310 215 335 260 Z" fill="#10B981"/>
+  <path d="M300 250 L300 135" stroke="#064E3B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="300" cy="130" r="18" fill="#F59E0B"/>
+  <text x="300" y="540" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#0F172A">BOTANICAL</text>
+  <text x="300" y="588" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" letter-spacing="8" font-weight="700" fill="#059669">COFFEE ART</text>
+  <line x1="200" y1="622" x2="400" y2="622" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="300" y="665" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#64748B">MINIMALIST ILLUSTRATION SERIES • A3</text>
+</svg>

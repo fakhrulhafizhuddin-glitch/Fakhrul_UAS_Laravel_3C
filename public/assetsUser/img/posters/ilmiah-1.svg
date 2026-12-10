@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#F1F5F9"/>
+  <rect x="26" y="26" width="548" height="148" rx="18" fill="#0F172A"/>
+  <rect x="48" y="46" width="166" height="28" rx="14" fill="#00B87C"/>
+  <text x="131" y="65" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFF">POSTER ILMIAH • A1</text>
+  <text x="48" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#FFFFFF">ANALISIS KOMPUTASI HIJAU</text>
+  <text x="48" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94A3B8">Konferensi Riset Nasional &amp; Internasional 2026</text>
+  <rect x="26" y="192" width="264" height="265" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="26" y="192" width="264" height="38" rx="16" fill="#065F46"/>
+  <text x="44" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">1. ABSTRAK &amp; LATAR BELAKANG</text>
+  <rect x="44" y="248" width="224" height="12" rx="6" fill="#CBD5E1"/>
+  <rect x="44" y="270" width="205" height="12" rx="6" fill="#E2E8F0"/>
+  <rect x="44" y="292" width="220" height="12" rx="6" fill="#E2E8F0"/>
+  <rect x="44" y="314" width="180" height="12" rx="6" fill="#E2E8F0"/>
+  <rect x="44" y="352" width="224" height="82" rx="12" fill="#ECFDF5"/>
+  <text x="156" y="388" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#059669">p &lt; 0.001</text>
+  <text x="156" y="414" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#065F46">Signifikansi Validasi Model</text>
+  <rect x="310" y="192" width="264" height="265" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="310" y="192" width="264" height="38" rx="16" fill="#1D4ED8"/>
+  <text x="328" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">2. GRAFIK HASIL EKSPERIMEN</text>
+  <polyline points="338,415 385,370 432,382 478,312 536,270" fill="none" stroke="#00B87C" stroke-width="5" stroke-linecap="round"/>
+  <polyline points="338,415 385,398 432,390 478,365 536,345" fill="none" stroke="#2563EB" stroke-width="4" stroke-dasharray="6 5"/>
+  <circle cx="536" cy="270" r="8" fill="#00B87C"/>
+  <text x="336" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">Epoch 10 • 20 • 30 • 40 • 50</text>
+  <rect x="26" y="476" width="548" height="214" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="26" y="476" width="548" height="38" rx="16" fill="#0F172A"/>
+  <text x="44" y="500" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">3. METODOLOGI &amp; KESIMPULAN RISET</text>
+  <rect x="46" y="534" width="154" height="126" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="123" y="576" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">96.4%</text>
+  <text x="123" y="604" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748B">Akurasi Uji</text>
+  <rect x="223" y="534" width="154" height="126" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="300" y="576" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#059669">-42%</text>
+  <text x="300" y="604" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748B">Efisiensi Daya</text>
+  <rect x="400" y="534" width="154" height="126" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="477" y="582" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#065F46">QR REFERENSI</text>
+  <text x="477" y="606" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#047857">DOI Terverifikasi</text>
+  <text x="300" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#475569">AKADEMIKA DESAIN LAB • TEMPLATE POSTER ILMIAH</text>
+</svg>

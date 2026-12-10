@@ -1,0 +1,694 @@
+/* PosterVault — Stitch "Gallery Modern" Design System */
+:root {
+    --pv-surface: #faf8ff;
+    --pv-surface-lowest: #ffffff;
+    --pv-surface-low: #f2f3ff;
+    --pv-surface-container: #eaedff;
+    --pv-surface-high: #e2e7ff;
+    --pv-surface-highest: #dae2fd;
+    --pv-on-surface: #131b2e;
+    --pv-on-surface-variant: #424752;
+    --pv-inverse-surface: #283044;
+    --pv-inverse-on-surface: #eef0ff;
+    --pv-outline: #737784;
+    --pv-outline-variant: #c3c6d4;
+    --pv-border: #e2e8f0;
+    --pv-primary: #1656b6;
+    --pv-primary-container: #3a6fd0;
+    --pv-primary-hover: #2c58a8;
+    --pv-secondary: #315cac;
+    --pv-secondary-container: #83aaff;
+    --pv-on-secondary-container: #003c8a;
+    --pv-error: #ba1a1a;
+    --pv-error-container: #ffdad6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--pv-surface);
+    color: var(--pv-on-surface);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.02em;
+}
+
+main {
+    flex: 1;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 450, 'GRAD' 0, 'opsz' 24;
+    vertical-align: middle;
+    line-height: 1;
+}
+
+.material-symbols-outlined.filled {
+    font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.pv-container {
+    max-width: 1380px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+@media (max-width: 767.98px) {
+    .pv-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+/* Promo Top Bar & Sticky Glassy Header */
+.pv-header {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    background: rgba(250, 248, 255, 0.92);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 1px 8px rgba(15, 23, 42, 0.04);
+}
+
+.pv-promo-bar {
+    background: var(--pv-primary);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    padding: 7px 16px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.pv-nav-inner {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.pv-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--pv-primary);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: -0.02em;
+}
+
+.pv-brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--pv-primary), var(--pv-primary-container));
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(22, 86, 182, 0.24);
+}
+
+.pv-header-search {
+    display: flex;
+    align-items: center;
+    background: var(--pv-surface-lowest);
+    border: 1px solid var(--pv-border);
+    border-radius: 6px;
+    padding: 4px 6px 4px 12px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.pv-header-search:focus-within {
+    border-color: var(--pv-primary-container);
+    box-shadow: 0 0 0 3px rgba(58, 111, 208, 0.14);
+}
+
+.pv-header-search input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 13px;
+    color: var(--pv-on-surface);
+    width: 100%;
+    padding: 6px 8px;
+}
+
+.pv-header-search select {
+    border: none;
+    border-left: 1px solid var(--pv-surface-high);
+    background: transparent;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--pv-on-surface-variant);
+    padding: 4px 10px;
+    outline: none;
+    cursor: pointer;
+}
+
+.pv-nav-link {
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--pv-on-surface-variant);
+    text-decoration: none;
+    transition: all 0.18s ease;
+    white-space: nowrap;
+}
+
+.pv-nav-link:hover {
+    color: var(--pv-on-surface);
+    background: var(--pv-surface-container);
+}
+
+.pv-nav-link.active {
+    color: var(--pv-primary);
+    background: var(--pv-surface-high);
+}
+
+/* Mode Toggle Pill (Buyer Mode / Admin Portal) */
+.pv-mode-switch {
+    display: inline-flex;
+    align-items: center;
+    background: var(--pv-surface-container);
+    padding: 3px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+}
+
+.pv-mode-pill {
+    padding: 5px 12px;
+    border-radius: 999px;
+    text-decoration: none;
+    color: var(--pv-on-surface-variant);
+    transition: all 0.18s ease;
+    white-space: nowrap;
+}
+
+.pv-mode-pill:hover {
+    color: var(--pv-on-surface);
+}
+
+.pv-mode-pill.active {
+    background: var(--pv-primary-container);
+    color: #ffffff;
+    box-shadow: 0 1px 3px rgba(22, 86, 182, 0.25);
+}
+
+/* Sub-nav Category Ribbon */
+.pv-subnav {
+    background: rgba(242, 243, 255, 0.78);
+    border-top: 1px solid rgba(226, 232, 240, 0.65);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.75);
+}
+
+.pv-subnav-inner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+}
+
+.pv-subnav-inner::-webkit-scrollbar {
+    display: none;
+}
+
+.pv-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: var(--pv-surface-lowest);
+    border: 1px solid var(--pv-border);
+    color: var(--pv-on-surface-variant);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.18s ease;
+}
+
+.pv-chip:hover {
+    color: var(--pv-primary);
+    border-color: var(--pv-primary-container);
+    background: var(--pv-surface-low);
+}
+
+.pv-chip.active {
+    background: var(--pv-surface-highest);
+    border-color: var(--pv-primary-container);
+    color: var(--pv-primary);
+}
+
+/* Buttons (Gallery Modern disciplined radius 4px-6px) */
+.btn-pv-primary {
+    background: var(--pv-primary-container);
+    color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 13.5px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-pv-primary:hover {
+    background: var(--pv-primary-hover);
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px -4px rgba(58, 111, 208, 0.32);
+}
+
+.btn-pv-secondary {
+    background: var(--pv-surface-lowest);
+    color: var(--pv-on-surface);
+    border: 1px solid var(--pv-border);
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 13.5px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-pv-secondary:hover {
+    background: var(--pv-surface-low);
+    color: var(--pv-primary);
+    border-color: var(--pv-primary-container);
+}
+
+.btn-pv-soft {
+    background: var(--pv-surface-container);
+    color: var(--pv-on-surface);
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 13.5px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-pv-soft:hover {
+    background: var(--pv-surface-high);
+    color: var(--pv-primary);
+}
+
+/* Hero Showcase Banner */
+.pv-hero-section {
+    background: linear-gradient(180deg, rgba(226, 231, 255, 0.45) 0%, rgba(242, 243, 255, 0.65) 55%, var(--pv-surface) 100%);
+    padding: 28px 0 42px;
+    overflow: hidden;
+}
+
+.pv-hero-headline {
+    font-size: clamp(2rem, 3.6vw, 3rem);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    color: var(--pv-on-surface);
+}
+
+.pv-gradient-text {
+    background: linear-gradient(90deg, var(--pv-primary), var(--pv-primary-container), var(--pv-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.pv-mosaic-stage {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    height: 390px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pv-mosaic-back {
+    position: absolute;
+    top: 4px;
+    right: 12px;
+    width: 225px;
+    height: 305px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 20px 35px -10px rgba(15, 23, 42, 0.16);
+    transform: rotate(6deg);
+    transition: transform 0.3s ease;
+}
+
+.pv-mosaic-back:hover {
+    transform: rotate(2deg) scale(1.03);
+}
+
+.pv-mosaic-front {
+    position: absolute;
+    top: 34px;
+    left: 12px;
+    width: 245px;
+    height: 332px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 11px;
+    box-shadow: 0 25px 45px -12px rgba(22, 86, 182, 0.22);
+    transform: rotate(-3deg);
+    transition: transform 0.3s ease;
+    z-index: 2;
+}
+
+.pv-mosaic-front:hover {
+    transform: rotate(0deg) scale(1.03);
+}
+
+.pv-mosaic-chip {
+    position: absolute;
+    bottom: 2px;
+    right: 26px;
+    z-index: 5;
+    background: #ffffff;
+    border: 1px solid var(--pv-border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Stat Strip */
+.pv-stats-strip {
+    background: var(--pv-surface-lowest);
+    border: 1px solid var(--pv-border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.pv-stat-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 8px;
+    background: var(--pv-surface-high);
+    color: var(--pv-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Category Filter Tabs */
+.pv-cat-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    text-decoration: none;
+    background: var(--pv-surface-lowest);
+    color: var(--pv-on-surface-variant);
+    border: 1px solid var(--pv-border);
+    white-space: nowrap;
+    transition: all 0.18s ease;
+}
+
+.pv-cat-tab:hover {
+    color: var(--pv-on-surface);
+    background: var(--pv-surface-container);
+}
+
+.pv-cat-tab.active {
+    background: var(--pv-primary-container);
+    border-color: var(--pv-primary-container);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(58, 111, 208, 0.25);
+}
+
+/* Surface Cards */
+.pv-card {
+    background: var(--pv-surface-lowest);
+    border: 1px solid var(--pv-border);
+    border-radius: 12px;
+    box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.04), 0 1px 2px -1px rgba(15, 23, 42, 0.02);
+}
+
+/* Archival Poster Card (Stitch Gallery Modern) */
+.pv-poster-card {
+    background: var(--pv-surface-lowest);
+    border: 1px solid var(--pv-border);
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.pv-poster-card:hover {
+    transform: translateY(-4px);
+    border-color: #cbd5e1;
+    box-shadow: 0 14px 30px -8px rgba(58, 111, 208, 0.14), 0 8px 12px -6px rgba(15, 23, 42, 0.06);
+}
+
+.pv-matte-frame {
+    background: var(--pv-surface-low);
+    padding: 12px;
+    position: relative;
+}
+
+.pv-poster-viewport {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #ffffff;
+    display: block;
+    box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.06);
+}
+
+.pv-poster-viewport img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+.pv-poster-card:hover .pv-poster-viewport img {
+    transform: scale(1.04);
+}
+
+.pv-quick-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(40, 48, 68, 0.42);
+    backdrop-filter: blur(2px);
+    opacity: 0;
+    transition: opacity 0.22s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pv-poster-card:hover .pv-quick-overlay {
+    opacity: 1;
+}
+
+.pv-badge-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    z-index: 2;
+}
+
+.pv-spec-chip {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: var(--pv-surface-container);
+    color: var(--pv-on-surface-variant);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.pv-spec-chip-primary {
+    background: var(--pv-surface-high);
+    color: var(--pv-primary);
+}
+
+.pv-card-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--pv-on-surface);
+    text-decoration: none;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.pv-card-title:hover {
+    color: var(--pv-primary);
+}
+
+/* Detail Page Spec & License Cards */
+.pv-license-card {
+    background: var(--pv-surface-low);
+    border: 1.5px solid transparent;
+    border-radius: 8px;
+    padding: 16px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.pv-license-card.selected,
+.pv-license-card:has(input:checked) {
+    background: var(--pv-surface-high);
+    border-color: var(--pv-primary-container);
+}
+
+/* Cart Icon Badge */
+.pv-bag-btn {
+    position: relative;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--pv-on-surface-variant);
+    text-decoration: none;
+    transition: background 0.18s, color 0.18s;
+}
+
+.pv-bag-btn:hover {
+    background: var(--pv-surface-container);
+    color: var(--pv-primary);
+}
+
+.pv-bag-count {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background: var(--pv-primary);
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Auth Card */
+.auth-wrapper {
+    min-height: calc(100vh - 220px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    background: var(--pv-surface-lowest);
+    border: 1px solid var(--pv-border);
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: 0 18px 40px -10px rgba(22, 86, 182, 0.1);
+}
+
+/* Footer */
+.pv-footer {
+    background: var(--pv-surface-lowest);
+    border-top: 1px solid var(--pv-border);
+    margin-top: 64px;
+}
+
+.pv-footer a {
+    color: var(--pv-on-surface-variant);
+    text-decoration: none;
+    font-size: 13.5px;
+}
+
+.pv-footer a:hover {
+    color: var(--pv-primary);
+}
+
+/* Pagination */
+.pagination .page-link {
+    border-radius: 6px !important;
+    margin: 0 3px;
+    color: var(--pv-on-surface);
+    border-color: var(--pv-border);
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--pv-primary-container);
+    border-color: var(--pv-primary-container);
+    color: #ffffff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--pv-primary-container);
+    box-shadow: 0 0 0 3px rgba(58, 111, 208, 0.15);
+}

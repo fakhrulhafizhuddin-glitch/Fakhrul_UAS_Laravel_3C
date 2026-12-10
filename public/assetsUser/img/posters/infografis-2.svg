@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#F8FAFC"/>
+  <rect x="30" y="30" width="540" height="740" rx="26" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="56" y="58" width="180" height="34" rx="17" fill="#ECFDF5"/>
+  <text x="146" y="80" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#059669">INFOGRAFIS ROADMAP</text>
+  <text x="56" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="800" fill="#0F172A">FULL-STACK</text>
+  <text x="56" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="800" fill="#00B87C">LARAVEL 12</text>
+  <line x1="100" y1="230" x2="100" y2="670" stroke="#A7F3D0" stroke-width="6" stroke-dasharray="10 8"/>
+  <circle cx="100" cy="255" r="22" fill="#00B87C"/>
+  <text x="100" y="262" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFF">1</text>
+  <rect x="142" y="224" width="398" height="74" rx="16" fill="#F1F5F9"/>
+  <text x="166" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Routing, Controller &amp; Blade</text>
+  <text x="166" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#64748B">Arsitektur MVC, Layout Inheritance &amp; Partials</text>
+  <circle cx="100" cy="375" r="22" fill="#059669"/>
+  <text x="100" y="382" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFF">2</text>
+  <rect x="142" y="344" width="398" height="74" rx="16" fill="#ECFDF5"/>
+  <text x="166" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#064E3B">Migration, Seeder &amp; Eloquent</text>
+  <text x="166" y="400" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#047857">Relasi One-to-Many, Factory Faker &amp; Query</text>
+  <circle cx="100" cy="495" r="22" fill="#0EA5E9"/>
+  <text x="100" y="502" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFF">3</text>
+  <rect x="142" y="464" width="398" height="74" rx="16" fill="#F0F9FF"/>
+  <text x="166" y="496" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#0C4A6E">CRUD Resource &amp; Upload File</text>
+  <text x="166" y="520" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0369A1">Validasi, Storage Link, Search &amp; Pagination</text>
+  <circle cx="100" cy="615" r="22" fill="#7C3AED"/>
+  <text x="100" y="622" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFF">4</text>
+  <rect x="142" y="584" width="398" height="74" rx="16" fill="#F5F3FF"/>
+  <text x="166" y="616" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#4C1D95">Auth Breeze &amp; Role Middleware</text>
+  <text x="166" y="640" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#6D28D9">Skema Admin &amp; Pembeli + RBAC Proteksi Route</text>
+  <text x="56" y="732" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">DEVVISUAL INDONESIA • POSTERLYNK A2 VECTOR</text>
+</svg>

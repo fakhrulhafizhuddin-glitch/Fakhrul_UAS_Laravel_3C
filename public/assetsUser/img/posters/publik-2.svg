@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#FFFBEB"/>
+  <rect x="0" y="0" width="600" height="230" fill="#1E293B"/>
+  <rect x="44" y="42" width="210" height="34" rx="17" fill="#F59E0B"/>
+  <text x="149" y="64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#1E293B">POSTER LAYANAN PUBLIK</text>
+  <text x="44" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="900" fill="#FFFFFF">LITERASI DIGITAL</text>
+  <text x="44" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#34D399">SARING SEBELUM SHARING</text>
+  <rect x="44" y="264" width="512" height="92" rx="18" fill="#FFFFFF" stroke="#FDE68A" stroke-width="2"/>
+  <circle cx="96" cy="310" r="24" fill="#00B87C"/>
+  <text x="96" y="317" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFF">1</text>
+  <text x="138" y="302" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#0F172A">Periksa Sumber Berita</text>
+  <text x="138" y="328" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#64748B">Pastikan berasal dari media resmi &amp; terverifikasi.</text>
+  <rect x="44" y="376" width="512" height="92" rx="18" fill="#FFFFFF" stroke="#FDE68A" stroke-width="2"/>
+  <circle cx="96" cy="422" r="24" fill="#F59E0B"/>
+  <text x="96" y="429" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFF">2</text>
+  <text x="138" y="414" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#0F172A">Jaga Privasi &amp; OTP Anda</text>
+  <text x="138" y="440" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#64748B">Jangan pernah bagikan kode OTP maupun password.</text>
+  <rect x="44" y="488" width="512" height="92" rx="18" fill="#FFFFFF" stroke="#FDE68A" stroke-width="2"/>
+  <circle cx="96" cy="534" r="24" fill="#2563EB"/>
+  <text x="96" y="541" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFF">3</text>
+  <text x="138" y="526" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#0F172A">Cek Fakta Sebelum Meneruskan</text>
+  <text x="138" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#64748B">Bandingkan minimal dua kanal informasi terpercaya.</text>
+  <rect x="44" y="618" width="512" height="122" rx="22" fill="#00B87C"/>
+  <text x="300" y="672" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="900" fill="#FFFFFF">BIJAK BERMEDIA SOSIAL</text>
+  <text x="300" y="706" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#ECFDF5">Ruang Warga Kreatif • Poster Edukasi Publik A3</text>
+</svg>
