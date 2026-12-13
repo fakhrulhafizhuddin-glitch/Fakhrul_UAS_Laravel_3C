@@ -241,8 +241,16 @@
                                 </a>
                             @endif
 
-                            <div class="text-center small text-muted py-2 rounded-2" style="background: var(--pv-surface-container); font-size: 12px;">
-                                Dilindungi autentikasi Breeze &amp; <code>RoleMiddleware</code>
+                            <div class="d-flex gap-2">
+                                <a href="{{ route('user.beranda') }}" class="btn-pv-secondary flex-grow-1 py-2">
+                                    <span class="material-symbols-outlined" style="font-size: 17px;">explore</span>
+                                    Lihat Katalog Dulu
+                                </a>
+                                @guest
+                                    <a href="{{ route('register') }}" class="btn-pv-soft py-2 px-3">
+                                        Daftar Baru
+                                    </a>
+                                @endguest
                             </div>
                         </div>
                     </div>
